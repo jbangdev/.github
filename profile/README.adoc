@@ -1,5 +1,11 @@
 = Welcome to JBang
 
+++++
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jbangdev/jbang/main/images/jbang_typing_banner.svg" alt="Run anything with JBang" width="800">
+</p>
+++++
+
 JBang lets Students, Educators and Professional Developers create, edit and run self-contained source-only Java programs with unprecedented ease.
 
 https://jbang.dev/download[Download] and https://jbang.dev/documentation[Documentation] is on the https://jbang.dev website.
