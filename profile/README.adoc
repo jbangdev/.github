@@ -2,7 +2,7 @@
 
 ++++
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jbangdev/.github/main/profile/images/jbang_typing_banner.svg" alt="Run anything with JBang" width="800">
+  <img src="https://raw.githubusercontent.com/jbangdev/jbang/main/images/jbang_typing_banner.svg" alt="Run anything with JBang" width="800">
 </p>
 ++++
 
